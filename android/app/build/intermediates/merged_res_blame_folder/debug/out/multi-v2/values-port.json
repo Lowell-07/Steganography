@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.stegnospeech.app-mergeDebugResources-2:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Lowell\\.gradle\\caches\\transforms-3\\27e06c18bb1c8506891eb7915e9c3deb\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

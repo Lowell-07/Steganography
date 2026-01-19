@@ -1,0 +1,102 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.stegnospeech.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission
+12-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:6:5-107
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:6:22-77
+14        android:maxSdkVersion="32" />
+14-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:6:78-104
+15    <uses-permission
+15-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:7:5-108
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:7:22-78
+17        android:maxSdkVersion="32" />
+17-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:7:79-105
+18    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+18-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:8:5-76
+18-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:8:22-73
+19
+20    <permission
+20-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+21        android:name="com.stegnospeech.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.stegnospeech.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:10:5-26:19
+27        android:allowBackup="true"
+27-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:11:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.9.0] C:\Users\Lowell\.gradle\caches\transforms-3\68ef981b399d21a8279174a1551be16c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:icon="@mipmap/ic_launcher"
+31-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:12:9-43
+32        android:label="@string/app_name"
+32-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:13:9-41
+33        android:roundIcon="@mipmap/ic_launcher_round"
+33-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:14:9-54
+34        android:supportsRtl="true"
+34-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:15:9-35
+35        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+35-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:16:9-65
+36        <activity
+36-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:17:9-25:20
+37            android:name="com.stegnospeech.app.MainActivity"
+37-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:18:13-41
+38            android:exported="true"
+38-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:19:13-36
+39            android:screenOrientation="portrait" >
+39-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:20:13-49
+40            <intent-filter>
+40-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:21:13-24:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:22:17-69
+41-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:22:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:23:17-77
+43-->C:\AndroidProjects\Stegno\android\app\src\main\AndroidManifest.xml:23:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <provider
+47-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+48            android:name="androidx.startup.InitializationProvider"
+48-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+49            android:authorities="com.stegnospeech.app.androidx-startup"
+49-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+50            android:exported="false" >
+50-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+51            <meta-data
+51-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+52-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+53                android:value="androidx.startup" />
+53-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Lowell\.gradle\caches\transforms-3\2a258a8d124e363591f6cc9c2561e98e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+54            <meta-data
+54-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Lowell\.gradle\caches\transforms-3\39f541be32adbb00392f5449f752cd2f\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+55                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+55-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Lowell\.gradle\caches\transforms-3\39f541be32adbb00392f5449f752cd2f\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+56                android:value="androidx.startup" />
+56-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Lowell\.gradle\caches\transforms-3\39f541be32adbb00392f5449f752cd2f\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+57        </provider>
+58    </application>
+59
+60</manifest>

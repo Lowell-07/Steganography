@@ -1,33 +1,25 @@
-# --- Android ---
-android/app/build/
-android/.gradle/
-android/build/
+# ===== Android =====
+**/build/
+**/.gradle/
+local.properties
 *.apk
 *.aab
-*.dex
+*.log
+
+# ===== Java =====
 *.class
 
-# --- Gradle ---
-.gradle/
-build/
-
-# --- Django / Python ---
-backend/db.sqlite3
-backend/media/
-backend/__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.log
+# ===== Python / Django =====
 venv/
-.env
+__pycache__/
+*.pyc
+db.sqlite3
+media/
 
-# --- OS / IDE ---
+# ===== OS =====
 .DS_Store
 Thumbs.db
+
+# ===== IDE =====
 .idea/
 .vscode/
-
-# --- Crash logs ---
-hs_err_pid*.log
-replay_pid*.log

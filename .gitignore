@@ -22,5 +22,5 @@ Thumbs.db
 
 # ===== IDE =====
 .idea/
-.vscode/
 android/
+.vscode/
